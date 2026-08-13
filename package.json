@@ -1,0 +1,19 @@
+{
+  "name": "pagina-estudo-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch serve.ts",
+    "build": "tsc",
+    "start": "node dist/serve.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.112.3",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}

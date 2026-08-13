@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pagina de estudos</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Alice&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <header class="topbar">
+        <nav class="nav" aria-label="Navegação principal">
+            <a href="#about">Home</a>
+            <a href="#reviews">Artigos</a>
+            <a href="#conclusion">Pesquisas</a>
+            <a href="#comments">Comentários</a>
+            <a href="#">Mais</a>
+        </nav>
+    </header>
+
+    <div id="page">
+        <img src="assets/bg-image.png" alt="Imagem de um blog de reviews sobre educação">
+        <main>
+            <section id="about">
+                <h1>Por que não estudar na Doctum</h1>
+                <p>
+                    Um blog dedicado a reunir reviews, relatos e experiências reais de alunos e ex-alunos sobre os principais pontos fracos da Doctum. 
+                    Aqui, você encontra informações, críticas e opiniões que podem ajudar a entender melhor a realidade da instituição antes de tomar 
+                    uma decisão importante sobre sua formação. Nosso objetivo é apresentar diferentes experiências e levantar questões que muitas vezes 
+                    não aparecem nas propagandas ou nos canais oficiais, ajudando você a avaliar com mais cuidado a qualidade do ensino, o atendimento, 
+                    a estrutura, a organização e outros aspectos da faculdade. Antes de escolher onde investir seu tempo, dinheiro e futuro profissional, 
+                    conheça diferentes opiniões, compare alternativas e reflita se a Doctum realmente é a melhor opção para você. ( não vale a pena, sério mesmo...)
+
+                </p>
+            </section>
+            <section id="conclusion">
+                <h2>A unipac é melhor ?</h2>
+                <p>
+                    Se voce busca a unipac para melhorar o seus estudos ira se surpreender com a qualidade de ensino, atendimento e estrutura que a unipac oferece, 
+                    agora se voce busca para faculdade de TI ira se frustar, pois a unipac não oferece um bom curso de TI, mas se voce busca para faculdade de ADM, 
+                    DIREITO, ENGENHARIA, CONTABILIDADE e outros cursos a unipac é uma boa opção.
+                </p>
+            </section>
+            <section id="reviews">
+                <h2>Principais Comentarios</h2>
+                <article class="review">
+                    <h3>1. Estrutura insuficiente</h3>
+                    <p class="review-author">Bruno A.</p>
+                    <p>Salas e laboratórios com manutenção precária dificultam o aprendizado prático e geram desconforto em quem estuda na faculdade, ar condicionado não funciona nessa porra.</p>
+                </article>
+                <article class="review">
+                    <h3>2. Conteúdo bem ruim</h3>
+                    <p class="review-author">Fred S.</p>
+                    <p>Os cursos nem sempre acompanham as demandas do mercado, deixando o aluno despreparado para as oportunidades reais de trabalho, uma merda por assim dizer, justo pra caralho.</p>
+                </article>
+                <article class="review">
+                    <h3>3. Atendimento burocrático</h3>
+                    <p class="review-author">Ian C.</p>
+                    <p>Problemas como matrícula, reajuste de grades e suporte ao aluno levam muito tempo para serem resolvidos, aumentando a frustração.</p>
+                </article>
+            </section>
+            <section id="conclusion">
+                <h2>Conclusão</h2>
+                <p>
+                    Se você busca qualidade, inovação e apoio eficiente, vale pesquisar outras opções antes de decidir pela Doctum. Este blog pretende ajudar jovens a pensar melhor antes de fazer a escolha.
+                </p>
+            </section>
+            <section id="comments">
+                <h2>Deixe sua opinião</h2>
+                <p>Escreva sua review abaixo. ela vai entrar para analise ;-;</p>
+                <input id="comment-name" type="text" placeholder="Seu nome" maxlength="40" />
+                <textarea id="comment-input" placeholder="Escreva sua review aqui..." rows="5" maxlength="300"></textarea>
+                <div class="comment-actions">
+                    <button id="comment-submit" type="button">Enviar review</button>
+                    <button id="comment-clear" type="button" class="secondary-button">Limpar</button>
+                </div>
+                <div id="comment-message" class="info-message" aria-live="polite"></div>
+                <div id="comment-list" class="comment-list" aria-live="polite"></div>
+            </section>
+        </main>
+    </div>
+    <footer>
+    Feito por paulolums
+    <img src="assets/ph_heart-fill.svg" alt="imagem de um coração pequeno">
+</footer>
+
+<script src="front.js"></script>
+
+</body>
+</html>
